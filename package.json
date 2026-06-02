@@ -1,0 +1,15 @@
+{
+  "name": "@xmacna/funcionario-digital-cli",
+  "version": "0.1.0",
+  "description": "CLI for generating practical Funcionarios Digitais com IA briefs in Markdown or JSON.",
+  "license": "MIT",
+  "bin": {
+    "funcionario-digital": "bin/funcionario-digital.js"
+  },
+  "scripts": {
+    "test": "node bin/funcionario-digital.js brief --name Hermes --goal \"qualificar leads\" --channel WhatsApp --json"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
